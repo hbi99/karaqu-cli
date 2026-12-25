@@ -1,6 +1,6 @@
 {
   "name": "karaqu-cli",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "Command Line Interface for Karaqu",
   "type": "module",
   "scripts": {
